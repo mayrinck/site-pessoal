@@ -1099,6 +1099,39 @@ article {
     flex-grow: 1;
 }
 
+.original-publication {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding: 16px 20px;
+    border: 1px solid #315778;
+    border-radius: 10px;
+    background: #142534;
+    color: #fff;
+}
+
+.original-publication a {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: #0a66c2;
+    color: #fff;
+    font-weight: 600;
+}
+
+.original-publication a:hover {
+    background: #1678d3;
+    color: #fff;
+}
+
+.original-publication a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 article > h1, 
 article > h2, 
 article > h3, 

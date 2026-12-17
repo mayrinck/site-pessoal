@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Marti - Markdown Article Editor</title>
+    
+    <link rel="stylesheet" href="css/marti.css">
+    
+    <script src="libraries/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Marti Markdown Articles Generator</h1>
+
+        <div class="mode-buttons">
+            <button id="side-by-side" title="Lado a lado">📃</button>
+            <button id="vertical" title="Vertical">↕️</button>
+            <button id="tabs" title="Abas">🗂️</button>
+        </div>
+
+        <div class="metadata">
+            <input type="text" id="fileName" placeholder="Nome do arquivo (sem extensão)">
+            <input type="text" id="pageTitle" placeholder="Título da página">
+            <input type="text" id="pageDescription" placeholder="Descrição da página">
+            <input type="text" id="metaTags" placeholder="Meta tags (separadas por vírgula)">
+            <button id="generateTags">🏷️ Gerar Tags</button>
+        </div>
+
+        <hr>
+
+        <div class="toolbar">
+            <button onclick="insertMarkdown('**', '**')">B</button>
+            <button onclick="insertMarkdown('*', '*')">I</button>
+            <button onclick="insertMarkdown('`', '`')">Code</button>
+            <button onclick="insertMarkdown('![](', ')')">Img</button>
+            <button onclick="insertMarkdown('[', '](url)')">Link</button>
+            <button onclick="insertTable()">Tabela</button>
+            <span id="saveStatus">💾 Salvo</span>
+        </div>
+
+        <div id="editorPreviewWrapper" class="side-by-side">
+            <textarea id="markdownInput" placeholder="Escreva seu artigo em Markdown..."></textarea>
+            <div id="preview" class="preview"></div>
+        </div>
+
+        <div class="tabs-wrapper" style="display: none;">
+            <div class="tabs">
+                <button id="tabEditor">Editor</button>
+                <button id="tabPreview">Preview</button>
+            </div>
+            <div id="tabEditorContent">
+                <textarea id="markdownInputTab" placeholder="Escreva seu artigo em Markdown..."></textarea>
+            </div>
+            <div id="tabPreviewContent" class="preview"></div>
+        </div>
+
+        <button id="downloadBtn">📥 Baixar como HTML</button>
+    </div>
+</body>
+</html>
+
+<script src="js/marti.js"></script>
