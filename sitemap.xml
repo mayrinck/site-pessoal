@@ -1,87 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://renanmayrinck.com/</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/portfolio</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/produtos</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/portfolio/picdoc</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/portfolio/projeto-SAF-globo</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/figma-vs-penpot</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/design-no-linux</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/alternativas-gratuitas-pacote-adobe</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/index</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/portfolio/devmind-io</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/portfolio/penpot-desktop.html</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/o-que-e-progressive-web-app</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/whiteboarding-no-penpot</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://renanmayrinck.com/artigos/ocio-criativo</loc>
-  <lastmod>2026-05-05T05:03:01+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://renanmayrinck.com/</loc></url>
+  <url><loc>https://renanmayrinck.com/portfolio</loc></url>
+  <url><loc>https://renanmayrinck.com/produtos</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos</loc></url>
+  <url><loc>https://renanmayrinck.com/portfolio/picdoc</loc></url>
+  <url><loc>https://renanmayrinck.com/portfolio/projeto-SAF-globo</loc></url>
+  <url><loc>https://renanmayrinck.com/portfolio/devmind-io</loc></url>
+  <url><loc>https://renanmayrinck.com/portfolio/penpot-desktop</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/craftapps-adobe</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/o-que-e-progressive-web-app</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/figma-vs-penpot</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/design-no-linux</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/alternativas-gratuitas-pacote-adobe</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/ocio-criativo</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/whiteboarding-no-penpot</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/penpot-review</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/reflexao-pirataria-design</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/microsoft-android-futuro</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/microsoft-edge-baseado-chromium</loc></url>
+  <url><loc>https://renanmayrinck.com/artigos/artigos-11-e-13-direitos-autorais</loc></url>
 </urlset>

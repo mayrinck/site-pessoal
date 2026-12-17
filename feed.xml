@@ -7,51 +7,111 @@
     <category>Design e Tecnologia</category>
 
     <item>
+      <title>CraftApps: Clonaram a ADOBE e deixaram tudo DE GRAÇA!</title>
+      <link>https://renanmayrinck.com/artigos/craftapps-adobe</link>
+      <guid>https://renanmayrinck.com/artigos/craftapps-adobe</guid>
+      <description>Conheça os Craft Apps, ferramentas gratuitas da ArtCraft, e veja meus testes e reflexões sobre IA e software livre.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Tecnologia</category>
+    </item>
+
+    <item>
       <title>Progressive Web Apps (PWA): Guia Completo sobre o que são, as vantagens e como construir</title>
       <link>https://renanmayrinck.com/artigos/o-que-e-progressive-web-app</link>
+      <guid>https://renanmayrinck.com/artigos/o-que-e-progressive-web-app</guid>
       <description>Entenda o que é um Progressive Web App, veja comparativo PWA vs app nativo, confira cases reais e aprenda como construir o seu com HTML, CSS e JavaScript.</description>
-      <pubDate>Tue, 05 May 2026 10:00:00 -0300</pubDate>
+      <pubDate>Tue, 05 May 2026 12:00:00 -0300</pubDate>
       <category>Tecnologia</category>
     </item>
 
     <item>
       <title>Figma vs Penpot: Uma comparação honesta de quem usa ambos</title>
       <link>https://renanmayrinck.com/artigos/figma-vs-penpot</link>
+      <guid>https://renanmayrinck.com/artigos/figma-vs-penpot</guid>
       <description>Figma ou Penpot? Veja uma comparação honesta de quem usa ambos no dia a dia. Descubra prós, contras e qual ferramenta se encaixa melhor no seu projeto. Confira!</description>
-      <pubDate>Sat, 15 Nov 2025 20:00:00 -0300</pubDate>
+      <pubDate>Sat, 15 Nov 2025 12:00:00 -0300</pubDate>
       <category>Design</category>
     </item>
 
     <item>
       <title>Dá para ser designer profissional usando Linux e Softwares Livres?</title>
       <link>https://renanmayrinck.com/artigos/design-no-linux</link>
+      <guid>https://renanmayrinck.com/artigos/design-no-linux</guid>
       <description>Esqueça a Adobe: veja como ser designer no Linux com softwares livres. Análise de ferramentas, performance e um passo a passo para migrar sem dor de cabeça.</description>
-      <pubDate>Tue, 16 Sep 2025 19:00:00 -0300</pubDate>
+      <pubDate>Tue, 16 Sep 2025 12:00:00 -0300</pubDate>
       <category>Design</category>
     </item>
 
     <item>
       <title>Quais são as alternativas as ferramentas da Adobe?</title>
       <link>https://renanmayrinck.com/artigos/alternativas-gratuitas-pacote-adobe</link>
+      <guid>https://renanmayrinck.com/artigos/alternativas-gratuitas-pacote-adobe</guid>
       <description>Guia prático para substituir o pacote Adobe com ferramentas gratuitas, softwares livres ou de licença única vitalícia. Opções para design, vídeo, áudio e 3D, com dicas de compatibilidade de arquivos e atalhos para times migrarem com segurança.</description>
-      <pubDate>Fri, 01 Aug 2025 16:00:00 -0300</pubDate>
-      <category>Design</category>
-    </item>
-
-    <item>
-      <title>Whiteboarding no Penpot: Substitua Miro e FigJam de Graça</title>
-      <link>https://renanmayrinck.com/artigos/whiteboarding-no-penpot</link>
-      <description>Da ideação ao Business Model Canvas sem sair da ferramenta. Descubra os templates gratuitos que transformam o Penpot em um quadro colaborativo completo.</description>
-      <pubDate>Sat, 15 Jun 2024 16:32:00 -0300</pubDate>
+      <pubDate>Fri, 01 Aug 2025 12:00:00 -0300</pubDate>
       <category>Design</category>
     </item>
 
     <item>
       <title>O Ócio Criativo: o segredo dos Designers mais produtivos</title>
       <link>https://renanmayrinck.com/artigos/ocio-criativo</link>
-      <description>Esgotado e sem ideias? Veja como o ócio criativo — longe de ser preguiça — é a chave para desbloquear sua mente e voltar a criar como designer.</description>
-      <pubDate>Tue, 08 Apr 2025 08:00:00 -0300</pubDate>
+      <guid>https://renanmayrinck.com/artigos/ocio-criativo</guid>
+      <description>Como o descanso e o ócio criativo podem ajudar designers? Conheça pesquisas sobre pausas, criatividade e desempenho no trabalho.</description>
+      <pubDate>Tue, 08 Apr 2025 12:00:00 -0300</pubDate>
       <category>Carreira</category>
+    </item>
+
+    <item>
+      <title>Whiteboarding no Penpot: Substitua Miro e FigJam de Graça</title>
+      <link>https://renanmayrinck.com/artigos/whiteboarding-no-penpot</link>
+      <guid>https://renanmayrinck.com/artigos/whiteboarding-no-penpot</guid>
+      <description>Da ideação ao Business Model Canvas sem sair da ferramenta. Descubra os templates gratuitos que transformam o Penpot em um quadro colaborativo completo.</description>
+      <pubDate>Sat, 15 Jun 2024 12:00:00 -0300</pubDate>
+      <category>Design</category>
+    </item>
+
+    <item>
+      <title>Penpot - Uma mudança no jogo de ferramentas de UI e UX?</title>
+      <link>https://renanmayrinck.com/artigos/penpot-review</link>
+      <guid>https://renanmayrinck.com/artigos/penpot-review</guid>
+      <description>Uma reflexão sobre a saída do Penpot da fase beta, suas novidades e a integração entre design e código.</description>
+      <pubDate>Wed, 01 Feb 2023 12:00:00 -0300</pubDate>
+      <category>Design</category>
+    </item>
+
+    <item>
+      <title>Por que você ainda pirateia softwares?</title>
+      <link>https://renanmayrinck.com/artigos/reflexao-pirataria-design</link>
+      <guid>https://renanmayrinck.com/artigos/reflexao-pirataria-design</guid>
+      <description>Uma reflexão sobre os riscos de programas piratas e alternativas para design, escritório e Linux.</description>
+      <pubDate>Wed, 02 Jun 2021 12:00:00 -0300</pubDate>
+      <category>Tecnologia</category>
+    </item>
+
+    <item>
+      <title>Como a Microsoft pode adotar o Android no Futuro?</title>
+      <link>https://renanmayrinck.com/artigos/microsoft-android-futuro</link>
+      <guid>https://renanmayrinck.com/artigos/microsoft-android-futuro</guid>
+      <description>Uma reflexão sobre como a Microsoft poderia integrar seus produtos ao Android e retornar ao mercado de smartphones.</description>
+      <pubDate>Thu, 28 May 2020 12:00:00 -0300</pubDate>
+      <category>Tecnologia</category>
+    </item>
+
+    <item>
+      <title>Microsoft Edge agora será baseado no Chromium... Minhas Perspectivas.</title>
+      <link>https://renanmayrinck.com/artigos/microsoft-edge-baseado-chromium</link>
+      <guid>https://renanmayrinck.com/artigos/microsoft-edge-baseado-chromium</guid>
+      <description>Perspectivas sobre o Microsoft Edge baseado no Chromium, extensões, PWAs e a diversidade de navegadores.</description>
+      <pubDate>Thu, 11 Apr 2019 12:00:00 -0300</pubDate>
+      <category>Tecnologia</category>
+    </item>
+
+    <item>
+      <title>Regulação da internet européia: A preocupação com os artigos 11 e 13 faz sentido?</title>
+      <link>https://renanmayrinck.com/artigos/artigos-11-e-13-direitos-autorais</link>
+      <guid>https://renanmayrinck.com/artigos/artigos-11-e-13-direitos-autorais</guid>
+      <description>Uma análise das preocupações sobre os artigos 11 e 13 da proposta europeia de direitos autorais na internet.</description>
+      <pubDate>Tue, 04 Dec 2018 12:00:00 -0200</pubDate>
+      <category>Tecnologia</category>
     </item>
   </channel>
 </rss>
