@@ -1161,6 +1161,39 @@ article {
     outline-offset: 3px;
 }
 
+.nda-notice {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #c2410c;
+    border-left: 4px solid #f97316;
+    border-radius: 10px;
+    background: #2a1608;
+    color: #ffedd5;
+}
+
+.nda-notice p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.nda-notice a {
+    color: #fdba74;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.nda-notice a:hover {
+    color: #ffedd5;
+}
+
+.nda-notice a:focus-visible {
+    outline: 2px solid #fdba74;
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
 article > h1, 
 article > h2, 
 article > h3, 
